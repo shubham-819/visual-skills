@@ -1,0 +1,8 @@
+{
+  "name": "visual-skills",
+  "description": "Skills for making charts, sketches, animations and videos.",
+  "owner": { "name": "shubham-819" },
+  "plugins": [
+    { "name": "visual-skills", "source": "./", "description": "Charts, hand-drawn sketches, animations and explainer videos, made by your coding agent." }
+  ]
+}

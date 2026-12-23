@@ -1,0 +1,8 @@
+{
+  "name": "visual-skills",
+  "description": "Charts, hand-drawn sketches, animations and explainer videos, made by your coding agent.",
+  "version": "1.0.0",
+  "author": { "name": "shubham-819" },
+  "repository": "https://github.com/shubham-819/visual-skills",
+  "license": "MIT"
+}
